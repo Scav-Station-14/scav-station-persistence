@@ -23,8 +23,9 @@ enabled_crit = true
 
 [ic]
 flavor_text = true
+punctuation = true
 
-[lore]
+[ps14.lore]
 year_offset = 288
 
 [tips]
