@@ -569,4 +569,45 @@ Entries:
   id: 69
   time: '2026-12-15T23:53:09.0000000+00:00'
   url: https://github.com/michaelchessall/SS14-Persistence/pull/1062
+- author: rexf3511-lang
+  changes:
+  - message: YARR!!! Made the pirate revolver equal to the inspector, now its worthy of a pirate captain!
+    type: Tweak
+  id: 70
+  time: '2026-12-16T19:21:58.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1103
+- author: Cluckers1
+  changes:
+  - message: Fixed rumor market oops.
+    type: Fix
+  id: 71
+  time: '2026-12-19T00:11:00.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1106
+- author: Cluckers1
+  changes:
+  - message: Removed all RTGs and generators from rumor maps sorry guys.
+    type: Remove
+  - message: No more guaranteed retro laser pistols or kammerer
+    type: Tweak
+  id: 72
+  time: '2026-12-19T11:28:43.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1112
+- author: Gouzebumps
+  changes:
+  - message: Added Frostmint, Malt Barley, and Fire Ginger mutation variants.
+    type: Add
+  - message: Fixed brewing crops growing without nutrient requirements and their produce being inedible.
+    type: Fix
+  id: 73
+  time: '2026-12-19T11:38:29.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1113
+- author: NuclearCreeperIII
+  changes:
+  - message: HP threshholds for topicals, tricordrazine, etc are now scaled relative to species' HP.
+    type: Tweak
+  - message: Health Analyzers now display their damage in color-coded to convey health thresholds. Total damage reflects mob state thresholds (dead, crit, alive), while damage group colors indicate basic/advanced topical usability.
+    type: Add
+  id: 74
+  time: '2026-12-22T20:57:37.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1115
 Order: 0
